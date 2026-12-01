@@ -1,0 +1,8 @@
+{
+  "timeout": 5,
+  "webhook": "",
+  "targets": [
+    {"url": "https://openvps.dev"},
+    {"type": "tcp", "host": "example.com", "port": 443}
+  ]
+}
